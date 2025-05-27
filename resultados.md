@@ -4,3 +4,4 @@ Los resultados obtenidos fueron los esperados, dándonos como resultado de manda
 
 Por otra parte, el segundo código nos arroja el resultado de escribir un mensaje desde la consola de la raspbaerry para después ser mostrado en la pantalla oled:
 
+![Image](https://github.com/user-attachments/assets/8da1e2a6-edd7-4e7d-82a1-b8166fc90294)
