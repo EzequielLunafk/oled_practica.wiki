@@ -1,1 +1,1 @@
-c
+Se logró el objetivo de crear dos códigos en Python los cuales imprimen texto en una pantalla OLED ya sea un texto predefinido en el código o uno que el usuario deseé. Fue importante hacer correctamente la conexión I2C entre la Raspberry Pi y la pantalla ya que de esta manera nos aseguramos de su correcto funcionamiento. De igual forma tener las librerías instaladas fue importante para poder usarlas dentro del código Python. 
