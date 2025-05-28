@@ -16,4 +16,10 @@
 
 ![Conexión pantalla OLED con Raspberry Pi](https://www.raspberrypi-spy.co.uk/wp-content/uploads/2018/02/i2c_oled_128x64_raspberry_pi_wiring.png)
 
-3. 
+3. Después de crear los códigos en Python, abrir la terminal de la Raspberry Pi.  
+
+4. Si las librerías ya fueron instaladas, ejecutar los programas de la siguiente manera:
+
+`python3 nombre_del_archivo.py`
+
+5. Para el código de mensaje en pantalla se pedirá in INPUT el cual se escribirá en la terminal y se imprimirá en la pantalla OLED. 
