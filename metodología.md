@@ -3,3 +3,17 @@
 `pip3 install adafruit-circuitpython-ssd1306`
 
 `sudo apt-get install python3-pil`
+
+2. Conectar la pantalla OLED a la Raspberry Pi utilizando jumpers hembra-hembra de las siguiente manera:
+
+-El pin SDA de la pantalla va al pin número 3 de la Raspberry Pi (GPIO 2 o I2C1 SDA)
+
+-El pin SCL de la pantalla va al pin número 5 de la Raspberry Pi (GPIO 3 O I2C1 SCL) 
+
+-El pin VCC de la pantalla va al pin número 1 de la Raspberry Pi (3.3 V)
+
+-El pin GND va a cualquier pin GND de la Raspberry Pi como el 6, 9, 14, 20, 25, 30, 34 y 39
+
+![Conexión pantalla OLED con Raspberry Pi](https://www.raspberrypi-spy.co.uk/wp-content/uploads/2018/02/i2c_oled_128x64_raspberry_pi_wiring.png)
+
+3. 
